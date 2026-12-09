@@ -59,8 +59,8 @@ Based in Bengaluru, India.
 ### What I'm Building
 
 - **FuzX** (building now, in public) - a game engine in C++ with OpenGL and DirectX on Windows, now running on Android. [Watch the series][fuzx-playlist]
-- **Path tracing engine** - GPU ray tracing with CUDA and OpenGL. [Write-up][path-tracing]
-- **WebGL engine** - a web rendering engine in TypeScript on WebGL
+- **Path tracing engine** - "The Awakening", a GPU ray tracing demo with CUDA and OpenGL. [Watch the demo](https://youtu.be/ZjwjEj1Filo) · [Write-up][path-tracing]
+- **WebGL engine** - a web rendering engine in TypeScript on WebGL. [Watch the demo](https://www.youtube.com/watch?v=oxQNt2xViic)
 
 More in [the lab][lab].
 
@@ -68,15 +68,15 @@ More in [the lab][lab].
 
 ### Graphics Demos and Experiments
 
-- **The Jungle Book** - 7-minute fixed-function OpenGL and Win32 demo
-- **Nindiya** - team demo in WebGL and GLSL ES
-- **Physically based rendering** - PBR with image-based lighting
-- **Boids** - compute shader flock with instancing ([lesson][boids])
-- **Ray marching and metaballs** - SDFs in GLSL
-- **Tessellation shaders** ([write-up][tessellation])
-- **Batched grass**
-- **Spline editor** - inside my 3D engine
-- **Spritesheet animations** - in my C engine
+- **[The Jungle Book](https://www.youtube.com/watch?v=o8Brf2rFM8Y)** - 7-minute fixed-function OpenGL and Win32 demo
+- **[Nindiya](https://www.youtube.com/watch?v=cvptUELMK70)** - team demo in WebGL and GLSL ES
+- **[Physically based rendering](https://www.youtube.com/watch?v=WdJem9E2FTM)** - PBR with image-based lighting
+- **[Boids](https://www.youtube.com/watch?v=VJTXOKHJH28)** - compute shader flock with instancing ([lesson][boids])
+- **[Ray marching and metaballs](https://www.youtube.com/watch?v=duPCPKpa0zo)** - SDFs in GLSL
+- **[Tessellation shaders](https://www.youtube.com/watch?v=HZ_laNsUPm4)** - subdividing geometry on the GPU ([write-up][tessellation])
+- **[Batched grass](https://www.youtube.com/watch?v=XCUSl0CkOtc)** - batched rendering of grass blades
+- **[Spline editor](https://www.youtube.com/watch?v=osvT-_h_s7s)** - inside my 3D engine
+- **[Spritesheet animations](https://www.youtube.com/watch?v=Yu5HVNnA5Ew)** - in my C engine
 
 **Free browser tools:** [Texture Mixer][texture-mixer] · [Seamless Texture Maker][seamless-texture-maker]
 
