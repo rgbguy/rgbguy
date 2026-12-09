@@ -1,24 +1,45 @@
 <h1 align="left">Sagar Kalbande / RGBguy</h1>
 
-**Graphics & Game Engineer · XR · Low-Level Systems**
+**Graphics Engineer · Creator · Educator**
+
+*Graphics, gamedev and maths, built from scratch.*
 
 ---
 
-I'm an engineer deeply immersed in visual technologies: games, graphics, camera systems, and XR. I specialize in building high-performance graphics pipelines across Web, Desktop, and Android, and have led technical teams to ship scalable SDKs grounded in strong computer graphics fundamentals. My work blends research and engineering. I hold patents in XR and have a proven track record of delivering real-time systems that perform at scale.
+I build graphics from scratch. Then I show you how it works.
 
-I love understanding things from first principles and deriving the math by hand before writing a single line of code.
+I spent nine years as a graphics engineer at Qualcomm, ShareChat and Metadome, shipping rendering SDKs, XR research and real-time systems across Web, Desktop, Android and iOS. Now I build my own engines, turn equations into art, and teach it all from first principles.
+
+**425K+** community across platforms · **10M+** YouTube views · **9 years** in industry graphics · **2** AR patents filed
+
+Based in Bengaluru, India.
 
 ---
 
 ### Where I've Worked
 
-I've had the opportunity to work across research labs, unicorn startups, and product companies:
+**RGBguy** · Graphics Engineer, Creator, Educator · 2024 - present
+- Deep study of real-time rendering: custom rendering systems and core algorithms written from scratch
+- Mentored by [Dr. Vijay D. Gokhale][gokhale] at Astromedicomp, ranked at the top of a batch of 200+ students
+- Grew RGBguy from 800 followers to a 425K+ community (Instagram 251K+, Facebook 93K+, YouTube 81K+)
 
-- **Qualcomm XR Research** - tackling hard problems in extended reality at the hardware-software boundary
-- **ShareChat** - one of India's unicorns, working on graphics and visual systems at scale
-- Across these and other roles, I've worked on everything from mobile and web graphics SDKs to synthetic data generation pipelines, often alongside machine learning teams
+**[Metadome][metadome]** · Tech Lead, Web-Graphics Products · 2023 - 2024
+- Rebuilt a WebGL virtual try-on SDK from scratch, taking it from 10 FPS to 30+ on low-end devices and 60+ on high-end
+- Designed a flexible architecture for fast SKU creation and deployment
+- Led client launches, including a high-traffic Zepto x Holi collab
 
-In my earlier days I freelanced on Fiverr, building Unreal and Unity VR games and apps for clients around the world. Earned a Level 1 Seller rating doing it.
+**ShareChat** · SDE II, Graphics · 2022 - 2023
+- Owned development and release of Shutter, a cross-platform C++ graphics SDK on OpenGL and Metal that powers ShareChat's Motion Video, Video Editor and Camera
+- Built the FaceAR filter pipeline (Face3D overlay, Facemask, FaceMorph, image and video overlays) and the tooling designers use to author effects
+
+**Qualcomm** · Senior Engineer, XR Research · 2018 - 2022
+- Two AR patents filed: [Atlas management for AR content][patent-atlas] and [Multi-layer reprojection for AR][patent-reprojection]
+- Built a real-time depth compression algorithm for cloud VR reprojection on a phone-HMD split architecture, from literature survey through validation
+- Built a Blender + Python synthetic data pipeline that produced a 15+ TB training dataset for a light-estimation model
+- Top 5 of 250+ at QMaker's Challenge for a live point-cloud hologram with 1 ms capture-to-render latency
+
+**VizExperts** · Graphics Engineer · 2017 - 2018
+- Where it started: multiplayer VR simulations with VR interactions, inverse kinematics, game AI, networking, UI and audio
 
 ---
 
@@ -26,60 +47,97 @@ In my earlier days I freelanced on Fiverr, building Unreal and Unity VR games an
 
 | Domain | Tools and APIs |
 |---|---|
-| Languages | C, C++, Java (Android), Javascript |
-| Graphics APIs | OpenGL, OpenGL ES, WebGL, Vulkan, DirectX 11 |
+| Languages | C, C++, TypeScript, JavaScript, GLSL, Python, Java (Android) |
+| Graphics APIs | OpenGL, OpenGL ES, WebGL, Vulkan, DirectX, Metal |
+| GPU Compute | CUDA, compute shaders |
+| Platforms | Windows, Android, iOS, macOS, Web |
 | Game Engines | Unreal Engine, Unity |
-| Scripting and Automation | Blender (Python) |
+| Tooling | Blender (Python) |
 
 ---
 
 ### What I'm Building
 
-I've built multiple rendering engines from scratch:
+- **FuzX** (building now, in public) - a game engine in C++ with OpenGL and DirectX on Windows, now running on Android. [Watch the series][fuzx-playlist]
+- **Path tracing engine** - GPU ray tracing with CUDA and OpenGL. [Write-up][path-tracing]
+- **WebGL engine** - a web rendering engine in TypeScript on WebGL
 
-- **WebGL Engine** - full engine running in the browser
-- **OpenGL FFP Engine** - built on OpenGL's Fixed Function Pipeline
-- **FuzX** - an OpenGL programmable pipeline engine, currently being evolved into a cross-platform, cross-API engine
-
-Currently deepening my work in:
-
-- Low-level C and C++ internals
-- [x86 Assembly]
-- UNIX systems programming
-- Learning: Vulkan and Rust
+More in [the lab][lab].
 
 ---
 
 ### Graphics Demos and Experiments
 
-Most of my projects live in private repos while I complete a class at [Astromedicomp]. They'll go public once it wraps.
+- **The Jungle Book** - 7-minute fixed-function OpenGL and Win32 demo
+- **Nindiya** - team demo in WebGL and GLSL ES
+- **Physically based rendering** - PBR with image-based lighting
+- **Boids** - compute shader flock with instancing ([lesson][boids])
+- **Ray marching and metaballs** - SDFs in GLSL
+- **Tessellation shaders** ([write-up][tessellation])
+- **Batched grass**
+- **Spline editor** - inside my 3D engine
+- **Spritesheet animations** - in my C engine
 
-Follow me on LinkedIn to check out demo videos of:
+**Free browser tools:** [Texture Mixer][texture-mixer] · [Seamless Texture Maker][seamless-texture-maker]
 
-- WebGL Engine
-- PBR
-- Texture Space Shading
-- Particle System
-- Spline Editor (FuzX)
-- Spritesheet Flipbook
-- Raymarching with SDFs
+---
+
+### Writing
+
+- [Multithreading OpenGL: The Shared-Context Pattern](https://rgbguy.in/blogs/multithreading-opengl.html)
+- [CUDA-OpenGL Interop: Letting the GPU Talk to Itself](https://rgbguy.in/blogs/cuda-opengl-interop.html)
+- [Texture Space Shading](https://rgbguy.in/blogs/texture-space-shading.html)
+- [Why PS1 Games Wobble (And How to Fake It in OpenGL)](https://rgbguy.in/blogs/ps1-wobble.html)
+- [Computationally Fast Object Picking in OpenGL](https://rgbguy.in/blogs/object-picking.html)
+- [Adding MSAA to a Software Rasterizer](https://rgbguy.in/blogs/msaa.html)
+- [Your GPU fakes every texture. Here's the math it uses.](https://rgbguy.in/blogs/texture-compression.html)
+- [Writing a Software Rasterizer in C](https://rgbguy.in/blogs/software-rasterizer.html)
+
+All posts on the [blog][blog].
 
 ---
 
 ### Content
 
-I create videos on math, graphics, and game development as **RGBguy**, with over 300k followers across platforms.
+I make videos on maths, graphics and game development as **RGBguy**, for a community of 425K+ across Instagram, Facebook and YouTube.
+
+- **[How Games Work][learn-games]** - 28 lessons on the tech behind games
+- **[Made with Maths][learn-maths]** - 11 lessons turning equations into art
+
+I also spoke at IGDC 2026 in Chennai.
+
+---
+
+### Work With Me
+
+- **Graphics, rendering and R&D** - custom engines and hard rendering problems on Windows, Android, iOS and Web
+- **Teaching** - workshops, talks and cohorts on gamedev, graphics and maths from first principles
+- **Collaborations** - reaching developers, students and graphics enthusiasts
+
+Reach me at [partnerships@rgbguy.in](mailto:partnerships@rgbguy.in).
 
 ---
 
 ### Connect
 
-[Website][website] · [YouTube][youtube] · [Twitter][twitter] · [LinkedIn][linkedin] · [Instagram][instagram]
+[Website][website] · [YouTube][youtube] · [Instagram][instagram] · [Facebook][facebook] · [LinkedIn][linkedin]
 
-[website]: https://rgbguy.github.io/portfolio/
-[twitter]: https://twitter.com/rgbguy101
-[youtube]: https://www.youtube.com/c/RGBGuy
+[website]: https://rgbguy.in/
+[youtube]: https://www.youtube.com/@rgbguy
 [instagram]: https://www.instagram.com/rgbguy/
-[linkedin]: https://www.linkedin.com/in/sagarkalbande/
-[x86 Assembly]: https://github.com/rgbguy/Assembly101
-[Astromedicomp]: https://www.youtube.com/@AstroMediComp-Creations/videos 
+[facebook]: https://www.facebook.com/p/RGBguy-100072263191125/
+[linkedin]: https://www.linkedin.com/in/rgbguy/
+[lab]: https://rgbguy.in/projects.html
+[blog]: https://rgbguy.in/blog.html
+[learn-games]: https://rgbguy.in/learn/index.html#games
+[learn-maths]: https://rgbguy.in/learn/index.html#maths
+[metadome]: https://metadome.ai
+[gokhale]: https://www.astromedicomp.org/dr-vijay-gokhale/
+[patent-atlas]: https://patents.google.com/patent/US20210358219A1
+[patent-reprojection]: https://patents.google.com/patent/WO2021226535A1
+[fuzx-playlist]: https://www.youtube.com/playlist?list=PLSPtS15mOXMdVzjdtfMOc_Ekx0UVydaiy
+[path-tracing]: https://rgbguy.in/learn/games/path-tracing.html
+[boids]: https://rgbguy.in/learn/games/boids.html
+[tessellation]: https://rgbguy.in/blogs/tessellation.html
+[texture-mixer]: https://texture-mixer.vercel.app/
+[seamless-texture-maker]: https://seamless-texture-maker.vercel.app/
